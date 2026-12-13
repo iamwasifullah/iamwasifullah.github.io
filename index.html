@@ -175,6 +175,13 @@ section.first{border-top:0;padding-top:90px}
 .proj .link:hover{text-decoration:underline}
 .proj.featured{border-color:var(--gold-line);background:linear-gradient(180deg,var(--gold-soft),var(--card) 60%)}
 
+/* research */
+.rcard{display:flex;flex-direction:column}
+.rcard .rtop{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px}
+.rcard .rnum{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;color:var(--dim)}
+.rcard .badge{align-self:flex-start}
+.rcard h3{font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.1;letter-spacing:-.01em;margin:16px 0 12px}
+
 /* timeline rows */
 .rows{border-top:1px solid var(--line)}
 .trow{display:grid;grid-template-columns:150px 1fr auto;gap:28px;padding:30px 6px;border-bottom:1px solid var(--line);transition:background .3s}
@@ -259,6 +266,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <ul class="menu" id="menu">
       <li><a href="#about">About</a></li>
       <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#research">Research</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
@@ -355,10 +363,35 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">03 / Research</div>
+      <div><h2>Research <em>work</em></h2><p>Studies in machine learning and computer vision alongside my PhD in Artificial Intelligence.</p></div>
+    </div>
+    <div class="grid2">
+      <article class="card rcard reveal">
+        <div class="rtop"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5M16 4v5"/><path d="M12 12.2l1.1 2.2 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z"/></svg></div><span class="rnum">R — 01</span></div>
+        <span class="badge">Machine Learning</span>
+        <h3>Recommender Systems using the MovieLens Dataset</h3>
+        <p>Research on building and evaluating recommender systems that predict user preferences, using the MovieLens movie-ratings dataset as the benchmark.</p>
+        <div class="tags"><span class="tag">Recommender Systems</span><span class="tag">MovieLens</span><span class="tag">Machine Learning</span><span class="tag">Python</span></div>
+      </article>
+      <article class="card rcard reveal">
+        <div class="rtop"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></div><span class="rnum">R — 02</span></div>
+        <span class="badge gold">Systematic Literature Review</span>
+        <h3>Systematic Literature Review on YOLO Models</h3>
+        <p>A systematic review of the YOLO (You Only Look Once) family of real-time object-detection models in computer vision.</p>
+        <div class="tags"><span class="tag">Computer Vision</span><span class="tag">Object Detection</span><span class="tag">YOLO</span><span class="tag">Deep Learning</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="projects">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">03 / Projects</div>
+      <div class="eyebrow">04 / Projects</div>
       <div><h2>Selected <em>work</em></h2><p>Management systems and websites I have designed, built and maintained for non-profits and businesses.</p></div>
     </div>
     <div class="filters reveal" data-group="projGrid">
@@ -383,7 +416,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <section id="experience">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">04 / Experience</div>
+      <div class="eyebrow">05 / Experience</div>
       <div><h2>Where I've <em>worked</em></h2></div>
     </div>
     <div class="rows">
@@ -398,7 +431,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <section id="education">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">05 / Education</div>
+      <div class="eyebrow">06 / Education</div>
       <div><h2>Academic <em>foundation</em></h2><p>Academic qualifications verified by World Education Services (WES).</p></div>
     </div>
     <div class="grid3">
@@ -412,7 +445,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <section id="certifications">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">06 / Certifications</div>
+      <div class="eyebrow">07 / Certifications</div>
       <div><h2>Licenses &amp; <em>certifications</em></h2><p>23 credentials from Google, Coursera, the University of London and more.</p></div>
     </div>
     <div class="filters reveal" data-group="certList">
@@ -451,7 +484,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <section id="contact">
   <div class="wrap">
     <div class="contact-hero reveal">
-      <div class="eyebrow" style="justify-content:center">07 / Contact</div>
+      <div class="eyebrow" style="justify-content:center">08 / Contact</div>
       <h2 style="margin-top:18px">Let's build something <em>useful</em> together</h2>
       <p>I'm open to roles in AI, data analytics, MIS / ERP development and IT management, as well as freelance projects and research collaborations.</p>
       <div class="regions"><span class="chip ok">🇦🇪 UAE</span><span class="chip ok">🇸🇦 Saudi Arabia</span><span class="chip">On-site</span><span class="chip">Hybrid</span><span class="chip">Remote</span></div>
