@@ -1,323 +1,528 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wasif Ullah | AI &amp; Data Professional · MIS / ERP Developer</title>
-<meta name="description" content="Wasif Ullah — AI & Data Professional, System Administrator, MIS/ERP & Web Application Developer and PhD Scholar in Artificial Intelligence from Peshawar, Pakistan.">
-<meta name="keywords" content="Wasif Ullah, AI Engineer, Data Analyst, MIS Developer, ERP Developer, System Administrator, Python, SQL, Machine Learning, Peshawar, Pakistan">
+<title>Wasif Ullah | AI & Data Professional · MIS / ERP Developer</title>
+<meta name="description" content="Wasif Ullah — AI & Data Professional, System Administrator (Government of Khyber Pakhtunkhwa), MIS / ERP & Web Application Developer and PhD Scholar in Artificial Intelligence, Peshawar, Pakistan.">
+<meta name="keywords" content="Wasif Ullah, AI Engineer, Data Analyst, MIS Developer, ERP Developer, System Administrator, Python, SQL, Machine Learning, Peshawar, Pakistan, UAE, KSA">
 <meta property="og:title" content="Wasif Ullah | AI & Data Professional">
 <meta property="og:description" content="System Administrator · MIS / ERP & Web Application Developer · PhD Scholar (AI)">
+<meta property="og:url" content="https://iamwasifullah.github.io/">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#0d0e11">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ecebe6'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' fill='%230d0e11'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+try{var t=localStorage.getItem('wu-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}
+</script>
 <style>
 :root{
-  --bg:#0b1220; --bg2:#111a2e; --card:#15203a; --line:#22304f;
-  --text:#e6ecf7; --muted:#9aa8c3; --accent:#2dd4bf; --accent2:#60a5fa;
+  --serif:'Instrument Serif',Georgia,serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --radius:20px;
+}
+[data-theme="dark"]{
+  --bg:#0d0e11; --bg2:#111317; --card:#15171c; --card2:#1a1d23; --line:#25282f; --line2:#2f333b;
+  --text:#ecebe6; --muted:#a1a3ab; --dim:#6e717b;
+  --accent:#7fe0c4; --accent-soft:rgba(127,224,196,.12); --accent-line:rgba(127,224,196,.35);
+  --gold:#e5b454; --gold-soft:rgba(229,180,84,.10); --gold-line:rgba(229,180,84,.35);
+  --invert-bg:#ecebe6; --invert-text:#0d0e11; --shadow:0 30px 80px rgba(0,0,0,.45);
+}
+[data-theme="light"]{
+  --bg:#f6f5f0; --bg2:#efede6; --card:#ffffff; --card2:#faf9f5; --line:#e4e1d8; --line2:#d6d2c6;
+  --text:#16171b; --muted:#555862; --dim:#8a8c94;
+  --accent:#0b8a6c; --accent-soft:rgba(11,138,108,.09); --accent-line:rgba(11,138,108,.35);
+  --gold:#a86f12; --gold-soft:rgba(168,111,18,.08); --gold-line:rgba(168,111,18,.35);
+  --invert-bg:#16171b; --invert-text:#f6f5f0; --shadow:0 30px 70px rgba(30,30,20,.12);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .35s,color .35s}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#08110e}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.mono{font-family:var(--mono)}
+em.ac{font-family:var(--serif);font-style:italic;color:var(--accent)}
 
-/* Nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;font-size:1.15rem;color:var(--text)}
-.logo span{color:var(--accent)}
-.links{display:flex;gap:22px;list-style:none}
-.links a{color:var(--muted);font-size:.92rem;font-weight:500}
-.links a:hover{color:var(--text);text-decoration:none}
-.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;font-size:1.1rem;cursor:pointer}
+/* progress + nav */
+#progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--gold));z-index:100}
+header.nav{position:sticky;top:0;z-index:90;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600}
+.brand .mark{width:34px;height:34px;border-radius:9px;background:var(--invert-bg);color:var(--invert-text);display:grid;place-items:center;font-family:var(--serif);font-size:1.35rem}
+.menu{display:flex;gap:4px;list-style:none;align-items:center}
+.menu a{display:block;padding:7px 14px;border-radius:999px;font-size:.9rem;color:var(--muted);transition:.25s}
+.menu a:hover{color:var(--text)}
+.menu a.active{background:var(--invert-bg);color:var(--invert-text)}
+.nav-actions{display:flex;gap:8px;align-items:center}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:var(--card);color:var(--text);display:grid;place-items:center;cursor:pointer;transition:.25s}
+.icon-btn:hover{border-color:var(--accent-line);color:var(--accent)}
+.burger{display:none}
+[data-theme="dark"] .sun{display:none}
+[data-theme="light"] .moon{display:none}
 
-/* Hero */
-.hero{padding:96px 0 80px;background:radial-gradient(900px 400px at 80% 0%,rgba(45,212,191,.12),transparent),radial-gradient(700px 400px at 0% 100%,rgba(96,165,250,.10),transparent)}
-.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.35);color:var(--accent);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:22px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(45,212,191,.2)}
-h1{font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.1;font-weight:800;letter-spacing:-.02em}
-h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.role{font-size:1.15rem;color:var(--muted);margin:18px 0 30px;max-width:600px}
-.btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s}
-.btn-primary{background:var(--accent);color:#04201c}
-.btn-primary:hover{background:#5eead4;text-decoration:none}
-.btn-ghost{border:1px solid var(--line);color:var(--text)}
-.btn-ghost:hover{border-color:var(--accent);text-decoration:none}
-.avatar{width:260px;height:260px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:5rem;font-weight:800;color:#04201c;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 20px 60px rgba(45,212,191,.25)}
-.loc{text-align:center;color:var(--muted);margin-top:18px;font-size:.92rem}
+/* hero */
+.hero{padding:84px 0 56px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-20% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,var(--accent-soft),transparent 65%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;position:relative}
+.eyebrow{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);display:flex;align-items:center;gap:10px}
+.pulse{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,8vw,6.2rem);line-height:.98;letter-spacing:-.02em;margin:22px 0 26px}
+.hero h1 em{font-style:italic;color:var(--accent);display:block}
+.hero .lede{font-size:1.12rem;color:var(--muted);max-width:560px}
+.hero .lede strong{color:var(--text);font-weight:600}
+.typer-line{margin-top:18px;font-size:1.02rem;color:var(--muted)}
+.typer{color:var(--text);font-weight:600;border-right:2px solid var(--accent);padding-right:3px;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:999px;font-weight:500;font-size:.94rem;border:1px solid var(--line2);background:var(--card);transition:.25s}
+.btn:hover{border-color:var(--accent-line);transform:translateY(-2px)}
+.btn.primary{background:var(--invert-bg);color:var(--invert-text);border-color:transparent}
+.btn.primary:hover{box-shadow:0 10px 30px var(--accent-soft)}
+.btn .i{width:17px;height:17px}
 
-/* Stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-30px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center}
-.stat b{display:block;font-size:1.9rem;color:var(--accent)}
-.stat span{color:var(--muted);font-size:.88rem}
+.portrait{position:relative;border:1px solid var(--line);border-radius:28px;background:linear-gradient(160deg,var(--card2),var(--card));aspect-ratio:4/4.6;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:22px}
+.portrait::after{content:'';position:absolute;inset:0;background:radial-gradient(500px 300px at 70% 20%,var(--accent-soft),transparent 60%),repeating-linear-gradient(0deg,transparent 0 31px,var(--line) 31px 32px),repeating-linear-gradient(90deg,transparent 0 31px,var(--line) 31px 32px);opacity:.55;pointer-events:none}
+.portrait > *{position:relative;z-index:1}
+.p-top{display:flex;justify-content:space-between;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-size:.78rem;border:1px solid var(--line2);background:color-mix(in srgb,var(--card) 85%,transparent);color:var(--muted)}
+.chip.ok{color:var(--accent);border-color:var(--accent-line);background:var(--accent-soft)}
+.monogram{font-family:var(--serif);font-size:clamp(7rem,15vw,11rem);line-height:1;text-align:center;letter-spacing:-.04em;background:linear-gradient(135deg,var(--text) 30%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.p-caption{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;background:color-mix(in srgb,var(--bg) 70%,transparent);border:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.p-caption b{color:var(--text);font-weight:600}
+.float{position:absolute;z-index:2;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line2);box-shadow:var(--shadow);font-size:.8rem;animation:bob 6s ease-in-out infinite}
+.float b{display:block;font-size:1.05rem;color:var(--text)}
+.float span{color:var(--dim)}
+.f1{left:-26px;top:38%}
+.f2{right:-18px;top:20%;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-10px)}}
 
-/* Sections */
-section{padding:80px 0}
-.alt{background:var(--bg2)}
-.eyebrow{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.15em;text-transform:uppercase}
-h2{font-size:2rem;font-weight:800;margin:6px 0 34px;letter-spacing:-.01em}
-.lead{color:var(--muted);font-size:1.05rem;max-width:820px}
-.lead p+p{margin-top:14px}
+/* stats bento */
+.stats{display:grid;grid-template-columns:1.7fr repeat(4,1fr);gap:14px;margin-top:10px}
+.stat{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:24px 22px;display:flex;flex-direction:column;justify-content:space-between;min-height:168px;transition:.3s}
+.stat:hover{transform:translateY(-4px);border-color:var(--line2)}
+.stat .num{font-family:var(--serif);font-size:3.4rem;line-height:1}
+.stat p{font-size:.88rem;color:var(--muted);margin-top:14px}
+.stat.hl{background:var(--invert-bg);color:var(--invert-text);border-color:transparent}
+.stat.hl p{color:color-mix(in srgb,var(--invert-text) 70%,transparent)}
+.stat.hl .num{font-size:4.6rem}
+.stat.gold{background:var(--gold-soft);border-color:var(--gold-line)}
+.stat.gold .num{color:var(--gold)}
 
-.grid{display:grid;gap:20px}
-.g3{grid-template-columns:repeat(3,1fr)}
-.g2{grid-template-columns:repeat(2,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.2s}
-.card:hover{border-color:rgba(45,212,191,.5);transform:translateY(-3px)}
-.card h3{font-size:1.08rem;margin-bottom:8px}
-.card p,.card li{color:var(--muted);font-size:.93rem}
-.card ul{padding-left:18px;margin-top:8px}
-.ic{font-size:1.6rem;margin-bottom:12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.tag{background:rgba(96,165,250,.1);border:1px solid rgba(96,165,250,.3);color:#bcd4fb;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:500}
+/* sections */
+section{padding:110px 0;border-top:1px solid var(--line)}
+section.first{border-top:0;padding-top:90px}
+.sec-head{display:grid;grid-template-columns:220px 1fr;gap:24px;margin-bottom:54px;align-items:end}
+.sec-head .eyebrow{padding-bottom:12px}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,5vw,3.9rem);line-height:1.02;letter-spacing:-.015em}
+.sec-head h2 em{font-style:italic;color:var(--accent)}
+.sec-head p{color:var(--muted);margin-top:14px;max-width:640px;font-size:1.04rem}
 
-/* Timeline */
-.tl{position:relative;padding-left:28px;border-left:2px solid var(--line)}
-.ti{position:relative;margin-bottom:34px}
-.ti::before{content:'';position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.ti .when{color:var(--accent);font-size:.85rem;font-weight:600}
-.ti h3{font-size:1.15rem;margin:2px 0}
-.ti .org{color:var(--text);opacity:.85;font-weight:500;font-size:.95rem}
-.ti ul{color:var(--muted);padding-left:18px;margin-top:8px;font-size:.94rem}
+/* about */
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start}
+.about .text p{color:var(--muted);font-size:1.06rem;margin-bottom:18px}
+.about .text p strong{color:var(--text);font-weight:600}
+.facts{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:8px 22px}
+.facts .row{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.facts .row:last-child{border-bottom:0}
+.facts .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding-top:3px}
+.facts .v{font-size:.95rem}
 
-.proj .live{display:inline-block;margin-top:12px;font-size:.88rem;font-weight:600}
-.featured{border-color:rgba(45,212,191,.45);background:linear-gradient(180deg,rgba(45,212,191,.07),var(--card))}
-.ftag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:26px;transition:transform .35s,border-color .35s,box-shadow .35s;position:relative}
+.card:hover{transform:translateY(-5px);border-color:var(--line2);box-shadow:var(--shadow)}
+.ibox{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);margin-bottom:20px}
+.card h3{font-size:1.14rem;font-weight:600;line-height:1.35;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.94rem}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+.tag{font-size:.76rem;padding:4px 11px;border-radius:999px;border:1px solid var(--line2);color:var(--muted)}
+.meter{margin-top:18px}
+.meter .lbl{display:flex;justify-content:space-between;font-size:.76rem;color:var(--dim);font-family:var(--mono);margin-bottom:6px}
+.bar{height:5px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--accent),var(--gold));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
 
-.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.cert{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:.93rem}
-.cert small{color:var(--muted);white-space:nowrap}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.filters button{font:inherit;font-size:.86rem;padding:8px 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--muted);cursor:pointer;transition:.25s;display:inline-flex;gap:8px;align-items:center}
+.filters button:hover{color:var(--text)}
+.filters button.on{background:var(--invert-bg);color:var(--invert-text);border-color:transparent}
+.filters .cnt{font-family:var(--mono);font-size:.7rem;opacity:.7}
+.hide{display:none !important}
 
-.contact{text-align:center}
-.contact .lead{margin:0 auto 30px}
-.socials{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+/* projects */
+.proj{display:flex;flex-direction:column}
+.proj .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:8px}
+.badge{font-size:.72rem;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.badge.gold{background:var(--gold-soft);color:var(--gold)}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;color:var(--muted);border:1px solid var(--line2);padding:3px 10px;border-radius:999px}
+.status::before{content:'';width:6px;height:6px;border-radius:50%;background:#34d399}
+.proj ul{list-style:none;margin-top:14px;display:grid;gap:7px}
+.proj li{font-size:.9rem;color:var(--muted);display:flex;gap:9px}
+.proj li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--accent);margin-top:9px;flex:none}
+.proj .link{margin-top:auto;padding-top:20px;display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:500;color:var(--accent)}
+.proj .link:hover{text-decoration:underline}
+.proj.featured{border-color:var(--gold-line);background:linear-gradient(180deg,var(--gold-soft),var(--card) 60%)}
 
-footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:.85rem}
+/* timeline rows */
+.rows{border-top:1px solid var(--line)}
+.trow{display:grid;grid-template-columns:150px 1fr auto;gap:28px;padding:30px 6px;border-bottom:1px solid var(--line);transition:background .3s}
+.trow:hover{background:var(--card)}
+.trow .yr{font-family:var(--mono);font-size:.82rem;color:var(--dim);padding-top:4px}
+.trow h3{font-size:1.18rem;font-weight:600}
+.trow .org{color:var(--accent);font-size:.94rem;margin-top:2px}
+.trow ul{list-style:none;margin-top:12px;display:grid;gap:6px}
+.trow li{color:var(--muted);font-size:.94rem;padding-left:18px;position:relative}
+.trow li::before{content:'—';position:absolute;left:0;color:var(--dim)}
+.pill{font-family:var(--mono);font-size:.72rem;padding:5px 10px;border-radius:8px;background:var(--accent-soft);color:var(--accent);height:max-content;white-space:nowrap}
+.pill.gold{background:var(--gold-soft);color:var(--gold)}
 
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-.reveal.show{opacity:1;transform:none}
+/* education */
+.edu .yr2{font-family:var(--mono);font-size:.78rem;color:var(--dim);margin-bottom:12px;display:block}
+.edu .grade{position:absolute;top:24px;right:24px}
 
-@media(max-width:900px){
-  .hero .wrap{grid-template-columns:1fr;text-align:center}
-  .role{margin-left:auto;margin-right:auto}
-  .btns{justify-content:center}
-  .avatar{width:180px;height:180px;font-size:3.6rem}
-  .g3{grid-template-columns:1fr 1fr}
-  .stats{grid-template-columns:1fr 1fr;margin-top:0}
-  .certs{grid-template-columns:1fr}
+/* certificates */
+.certs .crow{display:grid;grid-template-columns:44px 1fr auto;gap:18px;align-items:center;padding:16px 6px;border-bottom:1px solid var(--line);transition:background .25s}
+.certs .crow:hover{background:var(--card)}
+.certs .logo{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font-weight:700;font-size:.95rem;border:1px solid var(--line2);background:var(--card2)}
+.certs .t{font-weight:500;font-size:.98rem}
+.certs .s{color:var(--dim);font-size:.84rem}
+.certs .d{font-family:var(--mono);font-size:.76rem;color:var(--muted);border:1px solid var(--line2);padding:4px 10px;border-radius:8px;white-space:nowrap}
+.certs.collapsed .crow:nth-child(n+9){display:none}
+.more{margin-top:24px;text-align:center}
+
+/* contact */
+.contact-hero{text-align:center;max-width:760px;margin:0 auto 50px}
+.contact-hero h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.02em}
+.contact-hero h2 em{font-style:italic;color:var(--accent)}
+.contact-hero p{color:var(--muted);margin-top:18px;font-size:1.06rem}
+.regions{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ccard{display:flex;align-items:center;gap:16px}
+.ccard .ibox{margin:0}
+.ccard .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.ccard .v{font-weight:500}
+.ccard .arrow{margin-left:auto;color:var(--dim);transition:.25s}
+.ccard:hover .arrow{color:var(--accent);transform:translate(3px,-3px)}
+
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+#toTop{position:fixed;right:24px;bottom:24px;z-index:80;opacity:0;pointer-events:none;transition:.3s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .menu{display:none;position:absolute;top:68px;left:12px;right:12px;flex-direction:column;align-items:stretch;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{padding:12px 16px}
+  .burger{display:grid}
+  .hero .wrap{grid-template-columns:1fr}
+  .portrait{max-width:440px;width:100%;margin:0 auto}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat.hl{grid-column:span 2}
+  .sec-head{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
 }
-@media(max-width:640px){
-  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line)}
-  .links.open{display:flex}
-  .links li a{display:block;padding:14px 24px}
-  .menu-btn{display:block}
-  .g3,.g2{grid-template-columns:1fr}
-  section{padding:60px 0}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  section{padding:80px 0}
+  .grid3,.grid2{grid-template-columns:1fr}
+  .trow{grid-template-columns:1fr;gap:8px}
+  .trow .pill{justify-self:start}
+  .facts .row{grid-template-columns:1fr;gap:4px}
+  .f1{left:8px}.f2{right:8px}
+  .certs .crow{grid-template-columns:40px 1fr}
+  .certs .d{grid-column:2;justify-self:start}
 }
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div id="progress"></div>
 
-<nav>
+<header class="nav" id="top">
   <div class="wrap">
-    <a href="#home" class="logo">Wasif<span>.</span>Ullah</a>
-    <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
-    <ul class="links">
+    <a href="#home" class="brand"><span class="mark">W</span>Wasif Ullah</a>
+    <ul class="menu" id="menu">
       <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
+      <li><a href="#expertise">Expertise</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-  </div>
-</nav>
-
-<header class="hero" id="home">
-  <div class="wrap">
-    <div>
-      <div class="badge"><span class="dot"></span>Open to work · On-site · Hybrid · Remote</div>
-      <h1>Hi, I'm <span class="grad">Wasif Ullah</span></h1>
-      <p class="role">AI &amp; Data Professional · System Administrator · MIS / ERP &amp; Web Application Developer · Google Certified Data Analyst &amp; Project Manager · PhD Scholar (AI)</p>
-      <div class="btns">
-        <a class="btn btn-primary" href="#projects">View My Work</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/wasif-ullah" target="_blank" rel="noopener">LinkedIn Profile</a>
-        <a class="btn btn-ghost" href="#contact">Contact Me</a>
-      </div>
-    </div>
-    <div>
-      <div class="avatar">WU</div>
-      <p class="loc">📍 Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle light / dark theme">
+        <svg class="i moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+        <svg class="i sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu">
+        <svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
   </div>
 </header>
 
-<div class="wrap">
-  <div class="stats">
-    <div class="stat reveal"><b>9+</b><span>Years in Government IT</span></div>
-    <div class="stat reveal"><b>7</b><span>Systems &amp; Websites Delivered</span></div>
-    <div class="stat reveal"><b>23</b><span>Licenses &amp; Certifications</span></div>
-    <div class="stat reveal"><b>14</b><span>Years of Volunteering</span></div>
+<main id="home">
+<div class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow"><span class="pulse"></span>System Administrator · Government of Khyber Pakhtunkhwa</div>
+      <h1>Wasif<em>Ullah</em></h1>
+      <p class="lede"><strong>AI &amp; Data Professional</strong> and <strong>MIS / ERP &amp; Web Application Developer</strong> with 9+ years in government IT, a Master's in Computer Science (AI &amp; Data Science) and a PhD in Artificial Intelligence in progress at IMSciences, Peshawar.</p>
+      <p class="typer-line">I design and build <span class="typer" id="typer">MIS &amp; ERP systems</span></p>
+      <div class="cta">
+        <a class="btn primary" href="#contact"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>Get in touch</a>
+        <a class="btn" href="#projects"><svg class="i" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>View projects</a>
+        <a class="btn" href="https://www.linkedin.com/in/wasif-ullah" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V16M8 7.5v.01M12 16v-3.2a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg>LinkedIn</a>
+      </div>
+    </div>
+    <div class="reveal" style="position:relative">
+      <div class="portrait">
+        <div class="p-top"><span class="chip ok"><span class="pulse"></span>Open to work</span><span class="chip">Peshawar, PK</span></div>
+        <div class="monogram">WU</div>
+        <div class="p-caption"><svg class="i" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span><b>PhD Scholar (AI), IMSciences</b> · MS CS, AI &amp; Data Science</span></div>
+      </div>
+      <div class="float f1"><b>Google</b><span>Certified Data Analyst &amp; PM</span></div>
+      <div class="float f2"><b>UAE · KSA</b><span>On-site · Hybrid · Remote</span></div>
+    </div>
   </div>
 </div>
 
-<section id="about">
+<div class="wrap">
+  <div class="stats">
+    <div class="stat hl reveal"><div class="num"><span data-count="9">0</span>+</div><p>Years running IT systems, databases and MIS / ERP for the Government of Khyber Pakhtunkhwa</p></div>
+    <div class="stat reveal"><div class="num" data-count="7">0</div><p>Systems &amp; websites delivered</p></div>
+    <div class="stat gold reveal"><div class="num" data-count="23">0</div><p>Licenses &amp; certifications</p></div>
+    <div class="stat reveal"><div class="num" data-count="14">0</div><p>Years volunteering with CACEP</p></div>
+    <div class="stat reveal"><div class="num" data-count="3">0</div><p>Languages: English, Urdu, Pashto</p></div>
+  </div>
+</div>
+
+<section id="about" class="first">
   <div class="wrap">
-    <div class="eyebrow">About Me</div>
-    <h2>Turning data and systems into results</h2>
-    <div class="lead reveal">
-      <p>I am a Computer Science professional with an MS in Computer Science (major: Artificial Intelligence &amp; Data Science) and a PhD in Artificial Intelligence in progress at the Institute of Management Sciences (IMSciences), Peshawar.</p>
-      <p>Since 2017 I have worked as a <strong>System Administrator for the Government of Khyber Pakhtunkhwa</strong>, where I develop and manage MIS and ERP systems, administer databases, servers and IT infrastructure, build web applications, and deliver data analysis and Excel reporting for management.</p>
-      <p>Alongside that, I have designed and delivered MIS, ERP and web solutions for businesses and non-profits — combining practical administrative experience with skills in Python, SQL, machine learning and data analytics.</p>
+    <div class="sec-head reveal">
+      <div class="eyebrow">01 / About</div>
+      <div><h2>Building systems, <em>analysing</em> data</h2></div>
+    </div>
+    <div class="about">
+      <div class="text reveal">
+        <p>I'm a Computer Science professional from Peshawar, Pakistan, working where <strong>administration, software and data</strong> meet. Since 2017 I have served as a <strong>System Administrator for the Government of Khyber Pakhtunkhwa</strong>, developing and managing MIS and ERP systems, administering databases, servers and IT infrastructure, and delivering data analysis and Excel reporting for management.</p>
+        <p>I hold a <strong>Master's in Computer Science with a major in Artificial Intelligence &amp; Data Science</strong> (Grade A) from IMSciences, and I'm now a <strong>PhD Scholar in Artificial Intelligence</strong> there, researching machine learning, deep learning and data science.</p>
+        <p>Beyond my government role, I have designed and shipped management systems and websites for businesses and non-profits, including the Haashar Management System for the CACEP "Educate a Child" programme, which I have supported as a volunteer since 2012.</p>
+      </div>
+      <div class="facts reveal">
+        <div class="row"><div class="k">Role</div><div class="v">System Administrator, Govt. of Khyber Pakhtunkhwa</div></div>
+        <div class="row"><div class="k">Research</div><div class="v">PhD Scholar (AI), IMSciences Peshawar</div></div>
+        <div class="row"><div class="k">Degree</div><div class="v">MS Computer Science — AI &amp; Data Science</div></div>
+        <div class="row"><div class="k">Focus</div><div class="v">MIS / ERP · Data Analytics · Machine Learning · Web Apps</div></div>
+        <div class="row"><div class="k">Certified</div><div class="v">Google Advanced Data Analytics · Google Project Management</div></div>
+        <div class="row"><div class="k">Based in</div><div class="v">Peshawar, Pakistan — open to UAE &amp; KSA</div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="skills" class="alt">
+<section id="expertise">
   <div class="wrap">
-    <div class="eyebrow">Expertise</div>
-    <h2>Skills &amp; Technologies</h2>
-    <div class="grid g3">
-      <div class="card reveal"><div class="ic">🤖</div><h3>AI &amp; Machine Learning</h3><p>Model building, research and experimentation in Python.</p>
-        <div class="tags"><span class="tag">Artificial Intelligence</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span><span class="tag">Neural Networks</span><span class="tag">Responsible AI</span></div></div>
-      <div class="card reveal"><div class="ic">📊</div><h3>Data Science &amp; Analytics</h3><p>Statistical analysis, predictive analytics and reporting.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Data Analysis</span><span class="tag">Statistics</span><span class="tag">Big Data</span><span class="tag">Advanced Excel</span></div></div>
-      <div class="card reveal"><div class="ic">🏢</div><h3>MIS &amp; ERP Development</h3><p>End-to-end business systems: finance, HR, sales, records.</p>
-        <div class="tags"><span class="tag">MIS</span><span class="tag">ERP</span><span class="tag">Dashboards</span><span class="tag">Role-based Access</span><span class="tag">Reporting</span></div></div>
-      <div class="card reveal"><div class="ic">🌐</div><h3>Web Application Development</h3><p>Websites and web apps, hosting, domains and security.</p>
-        <div class="tags"><span class="tag">Web Development</span><span class="tag">Databases</span><span class="tag">cPanel Hosting</span><span class="tag">C++</span></div></div>
-      <div class="card reveal"><div class="ic">🖥️</div><h3>System Administration</h3><p>Servers, databases and IT infrastructure management.</p>
-        <div class="tags"><span class="tag">Database Administration</span><span class="tag">Servers</span><span class="tag">Networking</span><span class="tag">IT Support</span><span class="tag">Cyber Security</span></div></div>
-      <div class="card reveal"><div class="ic">📋</div><h3>Project &amp; Office Management</h3><p>Google-certified project management, planning to delivery.</p>
-        <div class="tags"><span class="tag">Project Management</span><span class="tag">Agile</span><span class="tag">Records Management</span><span class="tag">MS Word &amp; Excel</span></div></div>
+    <div class="sec-head reveal">
+      <div class="eyebrow">02 / Expertise</div>
+      <div><h2>What I <em>bring</em> to a team</h2><p>Practical skills built through nine years of running government systems and delivering client projects.</p></div>
+    </div>
+    <div class="grid3">
+      <div class="card reveal"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div><h3>MIS &amp; ERP Development</h3><p>End-to-end business systems covering finance, HR, sales, bookings and records, with role-based access and dashboards.</p><div class="meter"><div class="lbl"><span>Experience</span><span>Expert</span></div><div class="bar"><i data-w="95"></i></div></div></div>
+      <div class="card reveal"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Data Science &amp; Analytics</h3><p>Python, SQL and advanced Excel for statistical analysis, predictive models and management reporting.</p><div class="meter"><div class="lbl"><span>Experience</span><span>Advanced</span></div><div class="bar"><i data-w="88"></i></div></div></div>
+      <div class="card reveal"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div><h3>AI &amp; Machine Learning</h3><p>Machine learning and deep learning research in Python, from literature review to experiment design and model building.</p><div class="meter"><div class="lbl"><span>Experience</span><span>Advanced</span></div><div class="bar"><i data-w="82"></i></div></div></div>
+      <div class="card reveal"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></svg></div><h3>Web Application Development</h3><p>Websites and web apps with admin panels, plus cPanel hosting, domains, databases, security and backups.</p><div class="meter"><div class="lbl"><span>Experience</span><span>Expert</span></div><div class="bar"><i data-w="90"></i></div></div></div>
+      <div class="card reveal"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></div><h3>System &amp; Database Administration</h3><p>Servers, databases, networks and IT infrastructure, plus troubleshooting and user support across departments.</p><div class="meter"><div class="lbl"><span>Experience</span><span>Expert</span></div><div class="bar"><i data-w="93"></i></div></div></div>
+      <div class="card reveal"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Project &amp; Office Management</h3><p>Google-certified project management (including Agile), records management and office administration.</p><div class="meter"><div class="lbl"><span>Experience</span><span>Advanced</span></div><div class="bar"><i data-w="87"></i></div></div></div>
+    </div>
+    <div class="tags reveal" style="justify-content:center;margin-top:34px">
+      <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span><span class="tag">Data Analysis</span><span class="tag">Big Data</span><span class="tag">Power-user Excel</span><span class="tag">MIS</span><span class="tag">ERP</span><span class="tag">Web Development</span><span class="tag">cPanel</span><span class="tag">C++</span><span class="tag">Networking</span><span class="tag">Cyber Security</span><span class="tag">IoT</span><span class="tag">Agile</span><span class="tag">Responsible AI</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">03 / Projects</div>
+      <div><h2>Selected <em>work</em></h2><p>Management systems and websites I have designed, built and maintained for non-profits and businesses.</p></div>
+    </div>
+    <div class="filters reveal" data-group="projGrid">
+      <button class="on" data-f="all">All <span class="cnt">8</span></button>
+      <button data-f="np">Non-profit <span class="cnt">3</span></button>
+      <button data-f="mis">MIS / ERP <span class="cnt">6</span></button>
+      <button data-f="web">Websites <span class="cnt">3</span></button>
+    </div>
+    <div class="grid3" id="projGrid">
+      <article class="card proj featured reveal" data-cat="np mis"><div class="top"><span class="badge gold">★ Featured · Non-profit</span><span class="status">Live</span></div><h3>Haashar Management System — CACEP</h3><p>Secure web-based MIS for the CACEP / Haashar "Educate a Child" education-support programme.</p><ul><li>Role-based login, CAPTCHA, audit logs, auto sign-out</li><li>Student, sponsorship and programme records</li><li>Dashboards and reports</li></ul><a class="link" href="https://haashar.org/CACEP" target="_blank" rel="noopener">haashar.org/CACEP ↗</a></article>
+      <article class="card proj featured reveal" data-cat="np web"><div class="top"><span class="badge gold">★ Featured · Non-profit</span><span class="status">Live</span></div><h3>Haashar Association Website</h3><p>Official website of Haashar Association, a non-profit in Pakistan: design, development, hosting, security and backups.</p><a class="link" href="https://www.haashar.org" target="_blank" rel="noopener">haashar.org ↗</a></article>
+      <article class="card proj featured reveal" data-cat="np web"><div class="top"><span class="badge gold">★ Featured · Non-profit</span><span class="status">Live</span></div><h3>Educate a Child in Pakistan</h3><p>Web presence for the Educate a Child initiative, which supports children's education in Khyber Pakhtunkhwa.</p><a class="link" href="https://educateachildinpakistan.org" target="_blank" rel="noopener">educateachildinpakistan.org ↗</a></article>
+      <article class="card proj reveal" data-cat="mis web"><div class="top"><span class="badge">MIS + Website</span><span class="status">Live</span></div><h3>Uptown Sports Arena</h3><p>Management information system plus the official marketing website with an admin panel.</p><a class="link" href="https://www.uptownsportsarena.com" target="_blank" rel="noopener">uptownsportsarena.com ↗</a></article>
+      <article class="card proj reveal" data-cat="mis"><div class="top"><span class="badge">ERP / MIS</span></div><h3>Amazon Computer &amp; Laptops</h3><p>Complete ERP / MIS for a laptop store in Peshawar.</p><ul><li>Sales &amp; purchase records</li><li>Income &amp; expense tracking</li><li>Finance &amp; HR modules</li></ul></article>
+      <article class="card proj reveal" data-cat="mis"><div class="top"><span class="badge">MIS</span></div><h3>Platinum Marquee &amp; Jenny's Hall</h3><p>MIS for two wedding halls in Peshawar.</p><ul><li>Booking management</li><li>Finance &amp; expense modules</li><li>Customer payment records</li></ul></article>
+      <article class="card proj reveal" data-cat="mis"><div class="top"><span class="badge">MIS</span></div><h3>Gymnacity Gym Management</h3><p>MIS for a gym in Peshawar.</p><ul><li>Member registration &amp; monthly fees</li><li>Attendance tracking</li><li>Trainer schedules</li></ul></article>
+      <article class="card proj reveal" data-cat="mis"><div class="top"><span class="badge">Academic · 2014–15</span></div><h3>Computerization of Examination System</h3><p>Automated examination system at Islamia College University Peshawar.</p></article>
     </div>
   </div>
 </section>
 
 <section id="experience">
   <div class="wrap">
-    <div class="eyebrow">Career</div>
-    <h2>Experience</h2>
-    <div class="tl">
-      <div class="ti reveal">
-        <div class="when">Jan 2024 – Present</div>
-        <h3>PhD Scholar (Artificial Intelligence)</h3>
-        <div class="org">Institute of Management Sciences (IMSciences), Peshawar</div>
-        <ul><li>Research in machine learning, deep learning and data science</li><li>Literature review, experiment design and model building in Python</li><li>Academic writing and research presentation</li></ul>
-      </div>
-      <div class="ti reveal">
-        <div class="when">2017 – Present</div>
-        <h3>System Administrator</h3>
-        <div class="org">Government of Khyber Pakhtunkhwa · Peshawar</div>
-        <ul><li>Develop and manage MIS and ERP systems</li><li>Lead software development and project management, from planning to deployment</li><li>Administer databases, servers and IT infrastructure</li><li>Build and maintain web applications</li><li>Data analysis and Excel reporting for management</li><li>Office management and records management</li></ul>
-      </div>
-      <div class="ti reveal">
-        <div class="when">Nov 2012 – Present</div>
-        <h3>Volunteer – Peshawar Chapter</h3>
-        <div class="org">Canadian Association for Children's Education in Pakistan (CACEP)</div>
-        <ul><li>Built and manage the Haashar Management System (haashar.org/CACEP) for the Educate a Child programme</li><li>Develop and maintain the haashar.org website — hosting, domains, databases, security and backups</li><li>Support project management, data reporting and documentation</li><li>Provide IT support and train staff and volunteers</li></ul>
-      </div>
-      <div class="ti reveal">
-        <div class="when">Aug 2015 – Present</div>
-        <h3>Volunteer</h3>
-        <div class="org">Pakistan Education Support Project (PESP)</div>
-        <ul><li>Supporting girls' education across Khyber Pakhtunkhwa</li></ul>
-      </div>
+    <div class="sec-head reveal">
+      <div class="eyebrow">04 / Experience</div>
+      <div><h2>Where I've <em>worked</em></h2></div>
     </div>
-  </div>
-</section>
-
-<section id="projects" class="alt">
-  <div class="wrap">
-    <div class="eyebrow">Portfolio</div>
-    <h2>Featured Projects</h2>
-    <div class="grid g3 proj">
-      <div class="card featured reveal"><span class="ftag">★ Featured</span><h3>Haashar Management System – CACEP</h3><p>Secure web-based MIS for the CACEP / Haashar "Educate a Child" programme.</p>
-        <ul><li>Role-based login, CAPTCHA, audit logging, auto sign-out</li><li>Central records, dashboards &amp; reports</li></ul>
-        <a class="live" href="https://haashar.org/CACEP" target="_blank" rel="noopener">haashar.org/CACEP ↗</a></div>
-      <div class="card featured reveal"><span class="ftag">★ Featured</span><h3>Haashar Association Website</h3><p>Official website of Haashar Association, a non-profit organisation in Pakistan — design, development, hosting and maintenance.</p>
-        <a class="live" href="https://www.haashar.org" target="_blank" rel="noopener">haashar.org ↗</a></div>
-      <div class="card featured reveal"><span class="ftag">★ Featured</span><h3>Educate a Child in Pakistan</h3><p>Web presence for the Educate a Child education support initiative.</p>
-        <a class="live" href="https://educateachildinpakistan.org" target="_blank" rel="noopener">educateachildinpakistan.org ↗</a></div>
-      <div class="card reveal"><h3>MIS &amp; Website – Uptown Sports Arena</h3><p>Management information system plus the official marketing website with admin panel.</p>
-        <a class="live" href="https://www.uptownsportsarena.com" target="_blank" rel="noopener">uptownsportsarena.com ↗</a></div>
-      <div class="card reveal"><h3>ERP &amp; MIS – Amazon Computer &amp; Laptops</h3><p>Complete ERP / MIS for a laptop store in Peshawar.</p>
-        <ul><li>Sales &amp; purchase records</li><li>Income &amp; expense tracking</li><li>Financial &amp; HR modules</li></ul></div>
-      <div class="card reveal"><h3>Wedding Hall MIS – Platinum Marquee &amp; Jenny's Hall</h3><p>MIS for two wedding halls in Peshawar.</p>
-        <ul><li>Booking management</li><li>Financial &amp; expense modules</li><li>Customer payment records</li></ul></div>
-      <div class="card reveal"><h3>Gym Management MIS – Gymnacity</h3><p>MIS for a gym in Peshawar.</p>
-        <ul><li>Member registration &amp; monthly fees</li><li>Attendance tracking</li><li>Trainer schedules</li></ul></div>
-      <div class="card reveal"><h3>Computerization of Examination System</h3><p>Examination system automation at Islamia College University Peshawar (2014 – 2015).</p></div>
+    <div class="rows">
+      <div class="trow reveal"><div class="yr">2024 — Now</div><div><h3>PhD Scholar, Artificial Intelligence</h3><div class="org">Institute of Management Sciences (IMSciences), Peshawar</div><ul><li>Research in machine learning, deep learning and data science</li><li>Literature review, experiment design and model building in Python</li><li>Academic writing and research presentation</li></ul></div><span class="pill">Research</span></div>
+      <div class="trow reveal"><div class="yr">2017 — Now</div><div><h3>System Administrator</h3><div class="org">Government of Khyber Pakhtunkhwa · Peshawar</div><ul><li>Develop and manage MIS and ERP systems</li><li>Lead software development and project management, from planning to deployment</li><li>Administer databases, servers and IT infrastructure</li><li>Build and maintain web applications</li><li>Data analysis and Excel reporting for management; office and records management</li></ul></div><span class="pill gold">Full-time</span></div>
+      <div class="trow reveal"><div class="yr">2012 — Now</div><div><h3>Volunteer, Peshawar Chapter</h3><div class="org">Canadian Association for Children's Education in Pakistan (CACEP)</div><ul><li>Built and manage the Haashar Management System for the Educate a Child programme</li><li>Develop and maintain haashar.org: hosting, domains, databases, security and backups</li><li>Project management, data reporting, documentation, IT support and staff training</li></ul></div><span class="pill">Volunteer</span></div>
+      <div class="trow reveal"><div class="yr">2015 — Now</div><div><h3>Volunteer</h3><div class="org">Pakistan Education Support Project (PESP)</div><ul><li>Supporting girls' education across Khyber Pakhtunkhwa</li></ul></div><span class="pill">Volunteer</span></div>
     </div>
   </div>
 </section>
 
 <section id="education">
   <div class="wrap">
-    <div class="eyebrow">Academics</div>
-    <h2>Education</h2>
-    <div class="grid g3">
-      <div class="card reveal"><div class="ic">🎓</div><div class="when" style="color:var(--accent);font-weight:600;font-size:.85rem">2024 – Present</div><h3>PhD, Artificial Intelligence</h3><p>Institute of Management Sciences (IMSciences), Peshawar</p></div>
-      <div class="card reveal"><div class="ic">🎓</div><div class="when" style="color:var(--accent);font-weight:600;font-size:.85rem">2018 – 2021 · Grade A</div><h3>MS Computer Science</h3><p>Major: AI &amp; Data Science — IMSciences, Peshawar. Research: machine learning, deep learning, data mining, image processing.</p></div>
-      <div class="card reveal"><div class="ic">🎓</div><div class="when" style="color:var(--accent);font-weight:600;font-size:.85rem">2010 – 2014 · Grade A</div><h3>BS Computer Science</h3><p>Islamia College University Peshawar. Member, Study Aid Foundation for Excellence (SAFE).</p></div>
+    <div class="sec-head reveal">
+      <div class="eyebrow">05 / Education</div>
+      <div><h2>Academic <em>foundation</em></h2><p>Academic qualifications verified by World Education Services (WES).</p></div>
     </div>
-    <p class="lead" style="margin-top:26px">🌍 Languages: English · Urdu · Pashto (mother tongue) &nbsp;|&nbsp; 🏅 Academic qualifications verified by World Education Services (WES)</p>
+    <div class="grid3">
+      <div class="card edu reveal"><span class="pill grade">In progress</span><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><span class="yr2">2024 — Present</span><h3>PhD, Artificial Intelligence</h3><p>Institute of Management Sciences (IMSciences), Peshawar</p></div>
+      <div class="card edu reveal"><span class="pill gold grade">Grade A</span><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><span class="yr2">2018 — 2021</span><h3>MS Computer Science</h3><p>Major in AI &amp; Data Science, IMSciences Peshawar. Research: machine learning, deep learning, data mining, image processing.</p></div>
+      <div class="card edu reveal"><span class="pill gold grade">Grade A</span><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><span class="yr2">2010 — 2014</span><h3>BS Computer Science</h3><p>Islamia College University Peshawar. Member, Study Aid Foundation for Excellence (SAFE).</p></div>
+    </div>
   </div>
 </section>
 
-<section id="certifications" class="alt">
+<section id="certifications">
   <div class="wrap">
-    <div class="eyebrow">Credentials</div>
-    <h2>Licenses &amp; Certifications</h2>
-    <div class="certs">
-      <div class="cert reveal"><span><b>Google Project Management Professional Certificate</b> — Google</span><small>Oct 2026</small></div>
-      <div class="cert reveal"><span><b>Google Advanced Data Analytics Specialization</b> — Google</span><small>Jun 2025</small></div>
-      <div class="cert reveal"><span>Introduction to Responsible AI — Google Cloud</span><small>Nov 2026</small></div>
-      <div class="cert reveal"><span>Accelerate Your Job Search with AI — Google</span><small>Oct 2026</small></div>
-      <div class="cert reveal"><span>Agile Project Management — Google</span><small>Oct 2026</small></div>
-      <div class="cert reveal"><span>Capstone: Applying Project Management — Google</span><small>Oct 2026</small></div>
-      <div class="cert reveal"><span>Get Started with Python — Google</span><small>May 2025</small></div>
-      <div class="cert reveal"><span>Foundations of Data Science — Google</span><small>Jan 2025</small></div>
-      <div class="cert reveal"><span>Cyber Security Fundamentals — University of London</span><small>Jan 2025</small></div>
-      <div class="cert reveal"><span>Verified International Academic Qualifications — WES</span><small>Mar 2023</small></div>
-      <div class="cert reveal"><span>Internet of Things (IoT) — Pak-Japan Center</span><small>Nov 2022</small></div>
-      <div class="cert reveal"><span>Neural Networks and Deep Learning — Coursera</span><small>Apr 2020</small></div>
-      <div class="cert reveal"><span>Introduction to Data Science in Python — Coursera</span><small>Apr 2020</small></div>
-      <div class="cert reveal"><span>Introduction to Big Data — Coursera</span><small>May 2020</small></div>
-      <div class="cert reveal"><span>AI For Everyone — Coursera</span><small>Apr 2020</small></div>
-      <div class="cert reveal"><span>Microsoft Word &amp; Excel — Certified</span><small>&nbsp;</small></div>
+    <div class="sec-head reveal">
+      <div class="eyebrow">06 / Certifications</div>
+      <div><h2>Licenses &amp; <em>certifications</em></h2><p>23 credentials from Google, Coursera, the University of London and more.</p></div>
     </div>
-    <p class="lead" style="margin-top:22px">View all 23 credentials on <a href="https://www.linkedin.com/in/wasif-ullah/details/certifications/" target="_blank" rel="noopener">LinkedIn</a> or <a href="https://www.coursera.org/learner/wasif-ullah" target="_blank" rel="noopener">Coursera</a>.</p>
+    <div class="filters reveal" data-group="certList">
+      <button class="on" data-f="all">All</button>
+      <button data-f="data">AI &amp; Data</button>
+      <button data-f="pm">Project Management</button>
+      <button data-f="other">Security &amp; Other</button>
+    </div>
+    <div class="certs collapsed reveal" id="certList">
+      <div class="crow" data-cat="pm"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Google Project Management Professional Certificate</div><div class="s">Google</div></div><span class="d">Oct 2026</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Google Advanced Data Analytics Specialization</div><div class="s">Google</div></div><span class="d">Jun 2025</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#34a853">G</div><div><div class="t">Introduction to Responsible AI</div><div class="s">Google Cloud</div></div><span class="d">Nov 2026</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Accelerate Your Job Search with AI</div><div class="s">Google</div></div><span class="d">Oct 2026</span></div>
+      <div class="crow" data-cat="pm"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Agile Project Management</div><div class="s">Google</div></div><span class="d">Oct 2026</span></div>
+      <div class="crow" data-cat="pm"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Capstone: Applying Project Management in the Real World</div><div class="s">Google</div></div><span class="d">Oct 2026</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#0056d2">C</div><div><div class="t">Neural Networks and Deep Learning</div><div class="s">Coursera</div></div><span class="d">Apr 2020</span></div>
+      <div class="crow" data-cat="other"><div class="logo" style="color:#a3243b">L</div><div><div class="t">Cyber Security Fundamentals</div><div class="s">University of London</div></div><span class="d">Jan 2025</span></div>
+      <div class="crow" data-cat="pm"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Project Execution: Running the Project</div><div class="s">Google</div></div><span class="d">Sep 2026</span></div>
+      <div class="crow" data-cat="pm"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Project Planning: Putting It All Together</div><div class="s">Google</div></div><span class="d">Sep 2026</span></div>
+      <div class="crow" data-cat="pm"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Project Initiation: Starting a Successful Project</div><div class="s">Google</div></div><span class="d">Sep 2026</span></div>
+      <div class="crow" data-cat="pm"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Foundations of Project Management</div><div class="s">Google</div></div><span class="d">Aug 2026</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Get Started with Python</div><div class="s">Google</div></div><span class="d">May 2025</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#4285f4">G</div><div><div class="t">Foundations of Data Science</div><div class="s">Google</div></div><span class="d">Jan 2025</span></div>
+      <div class="crow" data-cat="other"><div class="logo" style="color:#e5b454">W</div><div><div class="t">Verified International Academic Qualifications</div><div class="s">World Education Services (WES)</div></div><span class="d">Mar 2023</span></div>
+      <div class="crow" data-cat="other"><div class="logo" style="color:#7fe0c4">P</div><div><div class="t">Internet of Things (IoT)</div><div class="s">Pak-Japan Center</div></div><span class="d">Nov 2022</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#0056d2">C</div><div><div class="t">Introduction to Big Data</div><div class="s">Coursera</div></div><span class="d">May 2020</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#0056d2">C</div><div><div class="t">Programming for Everybody (Getting Started with Python)</div><div class="s">Coursera</div></div><span class="d">May 2020</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#0056d2">C</div><div><div class="t">Introduction to Data Science in Python</div><div class="s">Coursera</div></div><span class="d">Apr 2020</span></div>
+      <div class="crow" data-cat="data"><div class="logo" style="color:#0056d2">C</div><div><div class="t">AI For Everyone</div><div class="s">Coursera</div></div><span class="d">Apr 2020</span></div>
+      <div class="crow" data-cat="other"><div class="logo" style="color:#2b7cd3">M</div><div><div class="t">Microsoft Word &amp; Excel</div><div class="s">Microsoft certified</div></div><span class="d">Certified</span></div>
+    </div>
+    <div class="more reveal"><button class="btn" id="moreBtn" style="font:inherit;cursor:pointer;color:var(--text)">Show all certifications</button></div>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact">
   <div class="wrap">
-    <div class="eyebrow">Get in Touch</div>
-    <h2>Let's work together</h2>
-    <p class="lead">I'm open to roles in AI, data analytics, MIS / ERP development and IT management — including opportunities in the UAE and Saudi Arabia — as well as freelance projects and research collaborations.</p>
-    <div class="socials">
-      <a class="btn btn-primary" href="https://www.linkedin.com/in/wasif-ullah" target="_blank" rel="noopener">Connect on LinkedIn</a>
-      <a class="btn btn-ghost" href="https://github.com/wasifullah-dev" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn-ghost" href="https://www.coursera.org/learner/wasif-ullah" target="_blank" rel="noopener">Coursera</a>
+    <div class="contact-hero reveal">
+      <div class="eyebrow" style="justify-content:center">07 / Contact</div>
+      <h2 style="margin-top:18px">Let's build something <em>useful</em> together</h2>
+      <p>I'm open to roles in AI, data analytics, MIS / ERP development and IT management, as well as freelance projects and research collaborations.</p>
+      <div class="regions"><span class="chip ok">🇦🇪 UAE</span><span class="chip ok">🇸🇦 Saudi Arabia</span><span class="chip">On-site</span><span class="chip">Hybrid</span><span class="chip">Remote</span></div>
+    </div>
+    <div class="grid2">
+      <a class="card ccard reveal" href="https://www.linkedin.com/in/wasif-ullah" target="_blank" rel="noopener"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V16M8 7.5v.01M12 16v-3.2a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg></div><div><div class="k">LinkedIn</div><div class="v">linkedin.com/in/wasif-ullah</div></div><span class="arrow">↗</span></a>
+      <a class="card ccard reveal" href="https://github.com/iamwasifullah" target="_blank" rel="noopener"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div><div><div class="k">GitHub</div><div class="v">github.com/iamwasifullah</div></div><span class="arrow">↗</span></a>
+      <a class="card ccard reveal" href="https://www.coursera.org/learner/wasif-ullah" target="_blank" rel="noopener"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></div><div><div class="k">Coursera</div><div class="v">coursera.org/learner/wasif-ullah</div></div><span class="arrow">↗</span></a>
+      <div class="card ccard reveal"><div class="ibox"><svg class="i" viewBox="0 0 24 24"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><div class="k">Location</div><div class="v">Peshawar, Khyber Pakhtunkhwa, Pakistan</div></div></div>
     </div>
   </div>
 </section>
+</main>
 
-<footer>© <span id="yr"></span> Wasif Ullah · Peshawar, Pakistan</footer>
+<footer>
+  <div class="wrap"><span>© <span id="yr"></span> Wasif Ullah</span><span class="mono">iamwasifullah.github.io</span></div>
+</footer>
+
+<button class="icon-btn" id="toTop" aria-label="Back to top"><svg class="i" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <script>
-document.getElementById('yr').textContent=new Date().getFullYear();
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+(function(){
+  var root=document.documentElement;
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var n=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',n);
+    try{localStorage.setItem('wu-theme',n);}catch(e){}
+  });
+
+  var menu=document.getElementById('menu');
+  document.getElementById('burger').addEventListener('click',function(){menu.classList.toggle('open');});
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');});});
+
+  var bar=document.getElementById('progress'),nav=document.querySelector('header.nav'),top=document.getElementById('toTop');
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-innerHeight;
+    bar.style.width=(h>0?scrollY/h*100:0)+'%';
+    nav.classList.toggle('scrolled',scrollY>10);
+    top.classList.toggle('show',scrollY>700);
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var links={};menu.querySelectorAll('a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].classList.toggle('active',k===e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('section[id]').forEach(function(s){so.observe(s);});
+
+  function countUp(el){var t=+el.getAttribute('data-count'),st=null;function f(ts){if(!st)st=ts;var p=Math.min((ts-st)/1500,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+  var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');el.querySelectorAll('[data-count]').forEach(countUp);if(el.hasAttribute('data-count'))countUp(el);el.querySelectorAll('.bar i').forEach(function(b){b.style.width=b.getAttribute('data-w')+'%';});ro.unobserve(el);});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+
+  var words=['MIS & ERP systems','data-driven dashboards','machine-learning models','secure web applications','reports that drive decisions'];
+  var tel=document.getElementById('typer'),wi=0,ci=words[0].length,del=true;
+  function type(){var w=words[wi];tel.textContent=w.slice(0,ci);
+    if(del){if(ci>0){ci--;setTimeout(type,32);}else{del=false;wi=(wi+1)%words.length;setTimeout(type,250);}}
+    else{if(ci<words[wi].length){ci++;setTimeout(type,65);}else{del=true;setTimeout(type,1800);}}}
+  setTimeout(type,2200);
+
+  var certs=document.getElementById('certList'),moreBtn=document.getElementById('moreBtn');
+  document.querySelectorAll('.filters[data-group]').forEach(function(g){
+    var target=document.getElementById(g.getAttribute('data-group'));
+    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+      g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});
+      var f=b.getAttribute('data-f');
+      target.querySelectorAll('[data-cat]').forEach(function(it){it.classList.toggle('hide',f!=='all'&&it.getAttribute('data-cat').split(' ').indexOf(f)<0);});
+      if(target===certs){var col=f==='all';certs.classList.toggle('collapsed',col);moreBtn.parentNode.classList.toggle('hide',!col);moreBtn.textContent='Show all certifications';}
+    });
+  });
+  moreBtn.addEventListener('click',function(){var c=certs.classList.toggle('collapsed');moreBtn.textContent=c?'Show all certifications':'Show fewer';});
+})();
 </script>
 </body>
 </html>
